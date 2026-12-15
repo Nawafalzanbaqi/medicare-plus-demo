@@ -13,7 +13,7 @@
 
 ## 🌐 Live Demo
 
-- **Website:** _(Vercel URL — to be added after deploy)_
+- **Website:** https://medicare.nawaf-alzanbaqi.dev (self-hosted on a Raspberry Pi 5 behind Cloudflare Tunnel)
 - **CMS Dashboard:** available on request — a fully Arabic-branded admin built on Sanity Studio with role-based access.
 
 ---
@@ -147,7 +147,7 @@ See [`.env.example`](./.env.example) for the full annotated list.
 
 | Variable | Type | Where to get it |
 |---|---|---|
-| `NEXT_PUBLIC_SITE_URL` | PUBLIC | Your deployment URL (e.g. `https://medicare-plus-demo.vercel.app`) |
+| `NEXT_PUBLIC_SITE_URL` | PUBLIC | Your deployment URL (e.g. `https://medicare.nawaf-alzanbaqi.dev`) |
 | `NEXT_PUBLIC_SANITY_PROJECT_ID` | PUBLIC | [sanity.io/manage](https://sanity.io/manage) → project settings |
 | `NEXT_PUBLIC_SANITY_DATASET` | PUBLIC | Usually `production` |
 | `NEXT_PUBLIC_SANITY_API_VERSION` | PUBLIC | Optional — pins query behavior to a date |
